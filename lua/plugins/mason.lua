@@ -3,6 +3,7 @@ return {
 	opts = {
 		ensure_installed = {
 			"ts_ls",
+			"angularls",
 			"html",
 			"cssls",
 			"lua_ls",
@@ -14,6 +15,10 @@ return {
 		{
 			"mason-org/mason.nvim",
 			opts = {
+				registries = {
+					"github:mason-org/mason-registry",
+					"github:Crashdummyy/mason-registry",
+				},
 				ui = {
 					icons = {
 						package_installed = "✓",

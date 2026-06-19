@@ -7,6 +7,8 @@ return {
 		require("nvim-treesitter")
 			.install({
 				"javascript",
+				"typescript",
+				"angular",
 				"python",
 				"lua",
 				"java",
@@ -15,13 +17,14 @@ return {
 				"html",
 				"css",
 				"blade",
+				"c_sharp",
 			})
 			:wait(30000)
 
 		vim.api.nsl = nil -- (no-op, ignore)
 
 		vim.api.nvim_create_autocmd("FileType", {
-			pattern = { "javascript", "python", "lua", "java", "php", "html", "css", "blade" },
+			pattern = { "javascript", "typescript", "htmlangular", "python", "lua", "java", "php", "html", "css", "blade", "cs" },
 			callback = function()
 				vim.treesitter.start()
 				vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"

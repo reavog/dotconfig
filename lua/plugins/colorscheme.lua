@@ -1,15 +1,15 @@
 return {
 	{
-		"ray-x/starry.nvim",
+		"catppuccin/nvim",
+		name = "catppuccin",
 		lazy = false,
 		priority = 1000,
-		config = function()
-			require("starry").setup({
-				style = {
-					name = "moonlight", -- or "dracula", "mariana", "deepocean", "earlysummer", etc.
-				},
-			})
-			vim.cmd.colorscheme("starry")
+		opts = {
+			flavour = "frappe",
+		},
+		config = function(_, opts)
+			require("catppuccin").setup(opts)
+			vim.cmd.colorscheme("catppuccin")
 		end,
 	},
 }

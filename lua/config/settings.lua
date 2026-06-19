@@ -14,9 +14,9 @@ vim.opt.guicursor = ""
 vim.opt.nu = true
 vim.opt.relativenumber = true
 
-vim.opt.tabstop = 4
-vim.opt.softtabstop = 4
-vim.opt.shiftwidth = 4
+vim.opt.tabstop = 2
+vim.opt.softtabstop = 2
+vim.opt.shiftwidth = 2
 vim.opt.expandtab = true
 
 vim.opt.autoindent = true
@@ -44,9 +44,15 @@ vim.opt.colorcolumn = ""
 
 vim.o.showmode = false
 
+vim.filetype.add({
+	extension = {
+		cshtml = "html",
+	},
+})
+
 -- wrap
 vim.api.nvim_create_autocmd("FileType", {
-	pattern = "typst",
+	pattern = { "typst", "text", "markdown" },
 	callback = function()
 		vim.opt_local.wrap = true
 		vim.opt_local.linebreak = true

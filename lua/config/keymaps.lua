@@ -65,6 +65,11 @@ vim.keymap.set("n", "<leader>y", '"+y')
 vim.keymap.set("v", "<leader>y", '"+y')
 vim.keymap.set("n", "<leader>Y", '"+Y')
 
+-- typst compile
+vim.keymap.set("n", "<leader>tc", function()
+	vim.cmd("!typst compile " .. vim.fn.shellescape(vim.fn.expand("%")))
+end, { desc = "Typst compile current file" })
+
 -- for wrap
 vim.keymap.set("n", "j", "gj", { buffer = true })
 vim.keymap.set("n", "k", "gk", { buffer = true })
