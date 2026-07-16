@@ -20,6 +20,7 @@ vim.keymap.set("n", "<leader>bo", vim.cmd.BufferLineCloseOthers, { desc = "Close
 vim.keymap.set("n", "<leader>e", vim.cmd.NvimTreeToggle)
 
 -- window traversal kepmap
+vim.keymap.set("n", "<leader>v", "<C-w>v", { desc = "Create vertical split" })
 vim.keymap.set("n", "<C-h>", "<C-w>h", { desc = "Move to left window" })
 vim.keymap.set("n", "<C-j>", "<C-w>j", { desc = "Move to down window" })
 vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to up window" })
